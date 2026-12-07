@@ -16,3 +16,63 @@ The purpose of this repository is to:
 - Support collaborative learning and knowledge sharing across QA teams.
 
 The repository will evolve through practical experimentation, technical documentation, lessons learned and real-world automation projects.
+
+## Getting started
+
+This repository uses Docker to provide an isolated and consistent Ansible execution environment, removing the requirement to install Ansible directly on the host machine.
+
+### Prerequisites
+
+- Git
+- Docker
+- Terminal access
+- VS Code (recommended)
+
+### Build the Ansible execution environment
+
+From the root of the cloned repository:
+
+```bash
+docker build -t ansible-for-qa .
+```
+
+### Verify Ansible installation
+
+```bash
+docker run --rm ansible-for-qa ansible --version
+```
+
+### Validate Ansible connectivity
+
+```bash
+docker run --rm ansible-for-qa ansible localhost -m ansible.builtin.ping
+```
+
+A successful execution should return `pong`.
+
+### Execute the QA environment preparation playbook
+
+```bash
+docker run --rm -v "$PWD:/ansible" ansible-for-qa ansible-playbook playbooks/prepare-qa.yaml
+```
+
+## Learning materials
+
+### Stage 01 — Ansible Fundamentals
+
+| Lesson | Topic | Learning material |
+|---|---|---|
+| 02 | Understanding Ansible | [Ansible concepts and architecture](01-fundamentals/02-understanding-ansible.md) |
+| 03 | Ansible execution environment | [Docker and Ansible setup](01-fundamentals/03-ansible-execution-environment.md) |
+| 04 | YAML fundamentals | [YAML and playbook development](01-fundamentals/04-yaml-and-playbooks.md) |
+| 05 | Inventories and managed nodes | Planned |
+| 06 | Ansible modules and commands | Planned |
+| 07 | Multi-node Docker lab | Planned |
+
+## Practical examples
+
+| Playbook | Purpose |
+|---|---|
+| [Prepare QA Environment](playbooks/prepare-qa.yaml) | Demonstrates directory creation, multiple tasks and status messages. |
+
+Additional examples will be introduced throughout the learning pathway.
