@@ -65,7 +65,7 @@ docker run --rm -v "$PWD:/ansible" ansible-for-qa ansible-playbook playbooks/pre
 | 02 | Understanding Ansible | [Ansible concepts and architecture](01-fundamentals/02-understanding-ansible.md) |
 | 03 | Ansible execution environment | [Docker and Ansible setup](01-fundamentals/03-ansible-execution-environment.md) |
 | 04 | YAML fundamentals | [YAML and playbook development](01-fundamentals/04-yaml-and-playbooks.md) |
-| 05 | Inventories and managed nodes | Planned |
+| 05 | Inventories and managed nodes | [Inventory management and host selection](01-fundamentals/05-inventories-and-managed-nodes.md) |
 | 06 | Ansible modules and commands | Planned |
 | 07 | Multi-node Docker lab | Planned |
 
