@@ -77,3 +77,17 @@ docker run --rm -v "$PWD:/ansible" ansible-for-qa ansible-playbook playbooks/pre
 | [Validate QA Environment](playbooks/validate-qa.yaml) | Demonstrates configuration management, registered variables, assertions and idempotency. |
 
 Additional examples will be introduced throughout the learning pathway.
+
+## Learning Mindset
+
+Embrace **self-directed and experiential learning**. The goal is not to memorise everything, but to develop the confidence to explore, investigate and solve problems independently.
+
+- **Be curious:** If you don't understand something, research it, consult documentation or ask questions.
+- **Experiment:** Make predictions, try different approaches and observe the results.
+- **Embrace mistakes:** Errors are opportunities to learn. Breaking something in a controlled environment is part of the process.
+- **Avoid comparison:** Everyone learns at a different pace. Focus on progress, not perfection.
+- **Share knowledge:** Encourage questions, technical discussions and collaborative learning.
+
+Even the most experienced engineers rely on documentation, research and experimentation. Knowing how to find answers is a skill in itself.
+
+**Stay curious, challenge assumptions and enjoy the learning process. Technical confidence develops through continuous learning, practical experience and a willingness to explore the unfamiliar.**
