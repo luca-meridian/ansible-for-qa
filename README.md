@@ -66,7 +66,7 @@ docker run --rm -v "$PWD:/ansible" ansible-for-qa ansible-playbook playbooks/pre
 | 03 | Ansible execution environment | [Docker and Ansible setup](01-fundamentals/03-ansible-execution-environment.md) |
 | 04 | YAML fundamentals | [YAML and playbook development](01-fundamentals/04-yaml-and-playbooks.md) |
 | 05 | Inventories and managed nodes | [Inventory management and host selection](01-fundamentals/05-inventories-and-managed-nodes.md) |
-| 06 | Ansible modules and commands | Planned |
+| 06 | Ansible modules and commands | [Ansible modules and environment validation](01-fundamentals/06-ansible-modules-and-validation.md) |
 | 07 | Multi-node Docker lab | Planned |
 
 ## Practical examples
@@ -74,5 +74,6 @@ docker run --rm -v "$PWD:/ansible" ansible-for-qa ansible-playbook playbooks/pre
 | Playbook | Purpose |
 |---|---|
 | [Prepare QA Environment](playbooks/prepare-qa.yaml) | Demonstrates directory creation, multiple tasks and status messages. |
+| [Validate QA Environment](playbooks/validate-qa.yaml) | Demonstrates configuration management, registered variables, assertions and idempotency. |
 
 Additional examples will be introduced throughout the learning pathway.

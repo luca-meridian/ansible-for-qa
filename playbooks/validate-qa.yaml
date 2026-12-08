@@ -1,0 +1,40 @@
+---
+- name: Prepare QA environment
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Create QA directory
+      ansible.builtin.file:
+        path: /tmp/qa
+        state: directory
+
+    - name: Create environment.txt
+      ansible.builtin.copy:
+        dest: /tmp/qa/environment.txt
+        content: "environment=qa\n"
+        mode: "0644"
+
+    - name: Inspect environment configuration file
+      ansible.builtin.stat:
+        path: /tmp/qa/environment.txt
+      register: config_file
+
+    - name: Verify configuration file exists
+      ansible.builtin.assert:
+        that:
+          - config_file.stat.exists
+        fail_msg: "Configuration file does not exist"
+
+    - name: Verify configuration file is a regular file
+      ansible.builtin.assert:
+        that:
+          - config_file.stat.isreg
+        fail_msg: "Configuration file is not a regular file"
+
+    - name: Verify configuration file permissions
+      ansible.builtin.assert:
+        that:
+          - config_file.stat.mode == "0644"
+        fail_msg: "Configuration file permissions are incorrect"
