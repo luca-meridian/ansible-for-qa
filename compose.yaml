@@ -1,0 +1,7 @@
+services:
+  control:
+    build: .
+    image: ansible-for-qa
+    volumes:
+      - .:/ansible
+    command: sleep infinity
